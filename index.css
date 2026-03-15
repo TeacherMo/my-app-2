@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-cream: #FDFCF8;
+  --color-brand-navy: #0A192F;
+  --color-brand-gold: #C5A059;
+  --color-brand-gold-light: #D4AF37;
+  --color-brand-gold-vibrant: #FFD700;
+  --color-brand-emerald: #064E3B;
+  --color-brand-burgundy: #7F1D1D;
+  --color-brand-rose: #BE123C;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-cream text-brand-navy font-sans;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-sm border border-brand-gold/20 shadow-sm;
+}
